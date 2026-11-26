@@ -571,8 +571,9 @@ html[data-mode="dark"] .avatar-3d__halo {
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: var(--status-live);
-  box-shadow: 0 0 8px var(--status-live);
+  background: #22c55e;
+  box-shadow: 0 0 8px rgba(34, 197, 94, 0.65);
+  flex-shrink: 0;
 }
 
 /* Desktop Out-of-Body Coordinates: Fully detached with clean negative space */
@@ -583,12 +584,12 @@ html[data-mode="dark"] .avatar-3d__halo {
 }
 .avatar-3d__chip.chip--left {
   top: 38%;
-  left: -8.5rem;
+  left: -9.5rem;
   transform: translateZ(55px);
 }
 .avatar-3d__chip.chip--right {
   top: 64%;
-  left: -7.5rem;
+  left: -10.5rem;
   right: auto;
   transform: translateZ(55px);
 }
@@ -909,10 +910,10 @@ html[data-mode="dark"] .avatar-3d__shadow {
     animation-delay: 0.9s;
   }
 
-  /* Right: Hovers in open canvas beside neck/collar (clear of body by 35px+) */
+  /* Right: Hovers cleanly in open space beside shoulder/neck curve without overlapping sleeve */
   .avatar-3d__chip.chip--right {
-    top: 52%;
-    right: 0.35rem;
+    top: 39%;
+    right: 0.25rem;
     left: auto;
     bottom: auto;
     transform: translateZ(50px);
